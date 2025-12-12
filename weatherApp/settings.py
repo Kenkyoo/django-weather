@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-3qbkx7i()us7k(-qf06wrj=$%v1x51*dw%l-5%(*160-j*bmwi
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ["https://django-weather-b7w1.onrender.com"]
+ALLOWED_HOSTS = ["django-weather-b7w1.onrender.com"]
 
 
 # Application definition
